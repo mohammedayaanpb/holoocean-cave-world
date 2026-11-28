@@ -2,7 +2,9 @@
 
 An underwater cave for AUV navigation and sonar experiments in HoloOcean. The port uses Paul-Antoine Le Tolguenec’s Gazebo cave geometry. It includes an editable Unreal level, a headlights-only version, and a free-flight map for exploring the passage. Tested on Windows with Unreal Engine 5.3 and the official HoloOcean **2.3.0** and **2.4.0** releases. [Mesh provenance and credits](CREDITS.md) · [Release compatibility](compatibility/UPSTREAM.md)
 
-![The cave passage in the HoloOcean viewport](results/cave_viewport.png)
+[![A rear three-quarter view of the HoveringAUV descending through a rock tunnel lit by its headlights](results/hovering-auv-headlights.gif)](results/hovering-auv-headlights.mp4)
+
+The HoveringAUV descends through `UuvCaveHeadlights` using only its two headlights. For this recording, one lamp sits higher and farther aft so its beam also lights the vehicle frame. [Watch the 8-second MP4](results/hovering-auv-headlights.mp4)
 
 ## Build and install on Windows
 
