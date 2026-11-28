@@ -1,0 +1,257 @@
+{
+  "client": "2.4.0",
+  "map": "/Game/CaveWorld/UuvCave",
+  "source_commit": "99fc3d79b2972bee7af76393d249865673c03398",
+  "turtle_cave": {
+    "agent": "TurtleAgent",
+    "spawn_m": [
+      -9,
+      -55,
+      -29.5
+    ],
+    "ticks": 120,
+    "ticks_per_sec": 30,
+    "platform": null,
+    "trials": {
+      "neutral": {
+        "action": [
+          0,
+          0
+        ],
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "displacement_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z_range_m": [
+          -29.5,
+          -29.5
+        ]
+      },
+      "command": {
+        "action": [
+          160,
+          0
+        ],
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "displacement_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z_range_m": [
+          -29.5,
+          -29.5
+        ]
+      }
+    },
+    "commanded_minus_neutral_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "collision_warnings": [
+      "Trying to simulate physics on ''/Game/CaveWorld/UuvCave.UuvCave:PersistentLevel.TurtleAgentBp_C_0.TurtleBodyMesh'' but it has ComplexAsSimple collision."
+    ]
+  },
+  "agent_bp_map": {
+    "UAV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/UAV/UAVBlueprint.UAVBlueprint_C'",
+    "Android": null,
+    "SphereRobot": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SphereRobot/SphereRobotBlueprint.SphereRobotBlueprint_C'",
+    "NavAgent": null,
+    "TurtleAgent": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TurtleAgent/TurtleAgentBp.TurtleAgentBp_C'",
+    "HandAgent": null,
+    "HoveringAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/HoveringAUV/HoveringAUVBlueprint.HoveringAUVBlueprint_C'",
+    "TorpedoAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TorpedoAUV/TorpedoAUVBlueprint.TorpedoAUVBlueprint_C'",
+    "SurfaceVessel": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SurfaceVessel/SurfaceVesselBP.SurfaceVesselBP_C'",
+    "FixedWing": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/FixedWing/BP_FixedWing.BP_FixedWing_C'",
+    "BlueROV2": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/BlueROV2/BlueROV2BP.BlueROV2BP_C'",
+    "CougUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/CougUV/BP_CougUV.BP_CougUV_C'",
+    "HuskyVehicle": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/HuskyVehicle/BP_Huskyvehicle1.BP_Huskyvehicle1_C'"
+  },
+  "turtle_platform": {
+    "agent": "TurtleAgent",
+    "spawn_m": [
+      -9,
+      -55,
+      7
+    ],
+    "ticks": 90,
+    "ticks_per_sec": 30,
+    "platform": {
+      "center_m": [
+        -9,
+        -55,
+        5
+      ],
+      "dimensions_m": [
+        80,
+        12,
+        1
+      ],
+      "settle_ticks": 60
+    },
+    "trials": {
+      "neutral": {
+        "action": [
+          0,
+          0
+        ],
+        "start_m": [
+          -9.0,
+          -55.0,
+          7.0
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          7.0
+        ],
+        "displacement_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z_range_m": [
+          7.0,
+          7.0
+        ]
+      },
+      "command": {
+        "action": [
+          160,
+          0
+        ],
+        "start_m": [
+          -9.0,
+          -55.0,
+          7.0
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          7.0
+        ],
+        "displacement_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z_range_m": [
+          7.0,
+          7.0
+        ]
+      }
+    },
+    "commanded_minus_neutral_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "collision_warnings": [
+      "Trying to simulate physics on ''/Game/CaveWorld/UuvCave.UuvCave:PersistentLevel.TurtleAgentBp_C_0.TurtleBodyMesh'' but it has ComplexAsSimple collision."
+    ]
+  },
+  "husky_platform": {
+    "agent": "HuskyVehicle",
+    "spawn_m": [
+      -9,
+      -55,
+      7
+    ],
+    "ticks": 60,
+    "ticks_per_sec": 30,
+    "platform": {
+      "center_m": [
+        -9,
+        -55,
+        5
+      ],
+      "dimensions_m": [
+        80,
+        12,
+        1
+      ],
+      "settle_ticks": 60
+    },
+    "trials": {
+      "neutral": {
+        "action": [
+          0,
+          0,
+          0
+        ],
+        "start_m": [
+          -8.999934196472168,
+          -54.99958419799805,
+          5.762210845947266
+        ],
+        "end_m": [
+          -8.999934196472168,
+          -54.99958801269531,
+          5.762210845947266
+        ],
+        "displacement_m": [
+          0.0,
+          -3.814697265625e-06,
+          0.0
+        ],
+        "z_range_m": [
+          5.762210845947266,
+          5.762210845947266
+        ]
+      },
+      "command": {
+        "action": [
+          1000,
+          1000,
+          0
+        ],
+        "start_m": [
+          -8.999934196472168,
+          -54.99958419799805,
+          5.762210845947266
+        ],
+        "end_m": [
+          18.12448501586914,
+          -54.56298065185547,
+          5.7622246742248535
+        ],
+        "displacement_m": [
+          27.12441921234131,
+          0.4366035461425781,
+          1.3828277587890625e-05
+        ],
+        "z_range_m": [
+          5.762210845947266,
+          5.7622246742248535
+        ]
+      }
+    },
+    "commanded_minus_neutral_m": [
+      27.12441921234131,
+      0.43660736083984375,
+      1.3828277587890625e-05
+    ],
+    "collision_warnings": []
+  }
+}

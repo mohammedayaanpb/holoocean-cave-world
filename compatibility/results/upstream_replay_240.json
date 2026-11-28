@@ -1,0 +1,554 @@
+{
+  "upstream": "https://github.com/byu-holoocean/HoloOcean",
+  "tag": "v2.4.0",
+  "source_commit": "99fc3d79b2972bee7af76393d249865673c03398",
+  "client_version": "2.4.0",
+  "pytest_version": "7.4.4",
+  "scenario": "UuvCaveHeadlights-HoveringImagingSonar",
+  "binary": "Windows/Holodeck/Binaries/Win64/Holodeck.exe",
+  "numpy_seed": 20261127,
+  "adaptations": "TestWorlds binary and TestWorld map redirected to installed CaveWorld/UuvCaveHeadlights. Cave world bounds and octree sizes used. First fixture spawn translated to cave station, preserving relative offsets, except surface buoyancy and far-field sonar. Real-time frame limit and engine console output disabled. Original agents, sensors, commands and assertions preserved.",
+  "pytest_exit_code": 0,
+  "launched_fixtures": [
+    {
+      "fixture": "test_hovering",
+      "agent_types": [
+        "HoveringAUV"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_blueROV",
+      "agent_types": [
+        "BlueROV2"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_torpedo",
+      "agent_types": [
+        "TorpedoAUV"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_CougUV",
+      "agent_types": [
+        "CougUV"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          -10
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_surface_vessel",
+      "agent_types": [
+        "SurfaceVessel"
+      ],
+      "original_spawns_m": [
+        [
+          10,
+          10,
+          3
+        ]
+      ],
+      "spawns_m": [
+        [
+          10,
+          10,
+          3
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "PerfectAUV",
+      "agent_types": [
+        "HoveringAUV"
+      ],
+      "original_spawns_m": [
+        [
+          0.0,
+          0.0,
+          5.0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test",
+      "agent_types": [
+        "TurtleAgent",
+        "TurtleAgent"
+      ],
+      "original_spawns_m": [
+        [
+          -10,
+          10,
+          0.25
+        ],
+        [
+          -10,
+          7,
+          0.25
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ],
+        [
+          0,
+          -58,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_velocity_sensor",
+      "agent_types": [
+        "TurtleAgent"
+      ],
+      "original_spawns_m": [
+        [
+          -1.5,
+          -1.5,
+          3.0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_velocity_sensor",
+      "agent_types": [
+        "TurtleAgent"
+      ],
+      "original_spawns_m": [
+        [
+          -1.5,
+          -1.5,
+          3.0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_velocity_sensor",
+      "agent_types": [
+        "TurtleAgent"
+      ],
+      "original_spawns_m": [
+        [
+          -1.5,
+          -1.5,
+          3.0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_depth_sensor",
+      "agent_types": [
+        "UavAgent"
+      ],
+      "original_spawns_m": [
+        [
+          0.95,
+          -1.75,
+          0.5
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_imu_sensor",
+      "agent_types": [
+        "TurtleAgent"
+      ],
+      "original_spawns_m": [
+        [
+          -1.5,
+          -1.5,
+          1.0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_location_sensor",
+      "agent_types": [
+        "SphereAgent"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_range_finder_sensor",
+      "agent_types": [
+        "SphereAgent"
+      ],
+      "original_spawns_m": [
+        [
+          0.95,
+          -1.75,
+          0.5
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_location_sensor",
+      "agent_types": [
+        "SphereAgent"
+      ],
+      "original_spawns_m": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spawns_m": [
+        [
+          0,
+          -55,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_location_sensor",
+      "agent_types": [
+        "HoveringAUV"
+      ],
+      "original_spawns_m": [
+        [
+          -100,
+          -100,
+          -100
+        ]
+      ],
+      "spawns_m": [
+        [
+          -100,
+          -100,
+          -100
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    },
+    {
+      "fixture": "test_currents",
+      "agent_types": [
+        "HoveringAUV"
+      ],
+      "original_spawns_m": [
+        [
+          18.5,
+          -25.5,
+          -10
+        ]
+      ],
+      "spawns_m": [
+        [
+          0.0,
+          -55.0,
+          -38.5
+        ]
+      ],
+      "process_map_argument": "UuvCaveHeadlights"
+    }
+  ],
+  "summary": {
+    "passed": 36
+  },
+  "tests": {
+    "tests/agents/test_hovering.py::test_thruster_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_hovering.py::test_manual_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_blueROV2.py::test_thruster_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_blueROV2.py::test_manual_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_torpedo.py::test_manual_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_torpedo.py::test_fin_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_couguv.py::test_manual_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_couguv.py::test_fin_dynamics": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_surface_vessel.py::test_buoyancy_from_sunk": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/agents/test_surface_vessel.py::test_buoyancy_from_drop": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_acoustic_beacon.py::test_sending[HoveringAUV]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_optical_modem_sensor.py::test_transmittable[TurtleAgent]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_rates.py::test_rates": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_dvl_sensor.py::test_dvl_noise": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_pose_sensor.py::test_pose_sensor_straight[TurtleAgent]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_depth_sensor.py::test_depth_sensor_noise[UavAgent]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_imu_sensor.py::test_imu_noise_accel": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_imu_sensor.py::test_imu_noise_angvel": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_imu_sensor.py::test_imu_noise_returnbias": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_imu_sensor.py::test_imu_noise_bias_accel": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_imu_sensor.py::test_imu_noise_bias_angvel": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_setting_vector[0]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_setting_vector[1]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_setting_vector[2]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_random[0]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_random[1]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_magnetometer_sensor.py::test_random[2]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_range_finder_sensor.py::test_range_finder_sensor_no_hit[SphereAgent]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_actor_rotation[0]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_actor_rotation[1]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_actor_rotation[2]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_sensor_rotation[0]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_sensor_rotation[1]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_rotations.py::test_sensor_rotation[2]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/sensors/test_octree_sonar_sensor.py::test_blank[HoveringAUV]": {
+      "outcome": "passed",
+      "phase": "call"
+    },
+    "tests/scenarios/test_currents.py::test_currents_underwater": {
+      "outcome": "passed",
+      "phase": "call"
+    }
+  },
+  "windows_linux_ci_gpu_guard_omitted": true,
+  "scene_specific_tests_excluded": {
+    "world": "RaycastSonarTestWorld",
+    "reason": "These eight reference arrays depend on the surfaces and trajectory of the upstream sonar test map.",
+    "modules_and_functions": {
+      "sensors/test_imaging_sonar.py": [
+        "test_gpu_sonar",
+        "test_raycast_sonar"
+      ],
+      "sensors/test_sidescan_sonar.py": [
+        "test_gpu_sonar",
+        "test_raycast_sonar"
+      ],
+      "sensors/test_singlebeam_sonar.py": [
+        "test_gpu_sonar",
+        "test_raycast_sonar"
+      ],
+      "sensors/test_profiling_sonar.py": [
+        "test_profiling_raycast",
+        "test_profiling_gpu"
+      ]
+    }
+  }
+}

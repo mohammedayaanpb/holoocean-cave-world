@@ -1,0 +1,160 @@
+{
+  "version": "2.4.0",
+  "engine_commit": "99fc3d79b2972bee7af76393d249865673c03398",
+  "world": "UuvCaveHeadlights",
+  "mode": "Packaged Windows game",
+  "lights": "off",
+  "actor_tags": "as saved in the level",
+  "material": "The official source project lists cave material M_URockA at 3000 kg/m3 and 5000 m/s. Echo shifts validate geometry. Intensity has no field calibration.",
+  "results": {
+    "RaycastImagingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 3000,
+        "WaterSpeedSound": 5000,
+        "Azimuth": 64,
+        "Elevation": 6,
+        "AzimuthBins": 48
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 0,
+          "max_intensity": 0.0,
+          "peak_m": null,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 0,
+          "max_intensity": 0.0,
+          "peak_m": null,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": null,
+      "matched_impedance_suppressed_echo": true
+    },
+    "GPUImagingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 3000,
+        "WaterSpeedSound": 5000,
+        "Azimuth": 64,
+        "Elevation": 6,
+        "AzimuthBins": 48,
+        "ResolutionX": 512
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 0,
+          "max_intensity": 0.0,
+          "peak_m": null,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 0,
+          "max_intensity": 0.0,
+          "peak_m": null,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": null,
+      "matched_impedance_suppressed_echo": true
+    }
+  },
+  "package": {
+    "executable": "Windows/Holodeck/Binaries/Win64/Holodeck.exe",
+    "sha256": "a7da96d94a55c20079632ebf68e74edc7bc169b1f5c1decda49186f5735ffe07",
+    "index": "Windows/Holodeck/Content/Paks/Holodeck-Windows.utoc",
+    "named_entries": {
+      "UuvCaveHeadlights.umap": true,
+      "GTMaterial.uasset": true,
+      "DepthRayMatIndexMaterial.uasset": true,
+      "DepthEffectMaterial_GLSL.uasset": false,
+      "DepthEffectMaterial.uasset": false
+    }
+  }
+}

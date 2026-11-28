@@ -1,0 +1,108 @@
+{
+  "world": "UuvCave",
+  "passed": true,
+  "ticks": 901,
+  "enclosed_ticks": 901,
+  "collision_ticks": 0,
+  "checkpoints": [
+    {
+      "name": "Upper passage",
+      "position_m": [
+        -8.989156723022461,
+        -54.900272369384766,
+        -29.483089447021484
+      ],
+      "time_s": 0.5,
+      "waypoint_error_m": 0.10173074149822876,
+      "wall_yaw_deg": 90,
+      "source_wall_m": 4.464,
+      "unreal_wall_m": 4.350247859954834,
+      "sonar_wall_m": 4.29140625,
+      "ceiling_m": 5.650562286376953,
+      "floor_m": 5.641290187835693,
+      "source_ceiling_m": 5.724,
+      "source_floor_m": 5.591,
+      "sonar_nonzero_bins": 290
+    },
+    {
+      "name": "Middle passage",
+      "position_m": [
+        -0.056875262409448624,
+        -54.89531707763672,
+        -38.43732452392578
+      ],
+      "time_s": 12.0,
+      "waypoint_error_m": 0.13461621377007443,
+      "wall_yaw_deg": 90,
+      "source_wall_m": 3.988,
+      "unreal_wall_m": 3.8985259532928467,
+      "sonar_wall_m": 3.9867187499999996,
+      "ceiling_m": 6.821316719055176,
+      "floor_m": 6.900516986846924,
+      "source_ceiling_m": 6.826,
+      "source_floor_m": 6.878,
+      "sonar_nonzero_bins": 380
+    },
+    {
+      "name": "Wall approach",
+      "position_m": [
+        -0.0039403848350048065,
+        -53.45071792602539,
+        -38.48839569091797
+      ],
+      "time_s": 15.0,
+      "waypoint_error_m": 0.05078296404462937,
+      "wall_yaw_deg": 90,
+      "source_wall_m": 2.488,
+      "unreal_wall_m": 2.4269869327545166,
+      "sonar_wall_m": 2.4023437499999996,
+      "ceiling_m": 6.412059307098389,
+      "floor_m": 4.213968276977539,
+      "source_ceiling_m": 6.495,
+      "source_floor_m": 4.294,
+      "sonar_nonzero_bins": 160
+    },
+    {
+      "name": "Return to middle",
+      "position_m": [
+        -0.0037994799204170704,
+        -54.872737884521484,
+        -38.48853302001953
+      ],
+      "time_s": 18.5,
+      "waypoint_error_m": 0.12783416489188315,
+      "wall_yaw_deg": 90,
+      "source_wall_m": 3.988,
+      "unreal_wall_m": 3.8492958545684814,
+      "sonar_wall_m": 3.7429687499999997,
+      "ceiling_m": 6.845304012298584,
+      "floor_m": 6.912558555603027,
+      "source_ceiling_m": 6.826,
+      "source_floor_m": 6.878,
+      "sonar_nonzero_bins": 356
+    },
+    {
+      "name": "Lower passage",
+      "position_m": [
+        8.945882797241211,
+        -54.89531326293945,
+        -45.98661804199219
+      ],
+      "time_s": 30.0,
+      "waypoint_error_m": 0.11860464304125207,
+      "wall_yaw_deg": 90,
+      "source_wall_m": 4.402,
+      "unreal_wall_m": 4.301644325256348,
+      "sonar_wall_m": 4.23046875,
+      "ceiling_m": 5.1643266677856445,
+      "floor_m": 5.359137535095215,
+      "source_ceiling_m": 5.16,
+      "source_floor_m": 5.241,
+      "sonar_nonzero_bins": 171
+    }
+  ],
+  "probe_echo_shift_m": 1.584375,
+  "probe_echo_recovery_m": 1.3406250000000002,
+  "displacement_m": 24.36666751864559,
+  "path_length_m": 27.53777163979751
+}

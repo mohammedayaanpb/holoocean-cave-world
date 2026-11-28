@@ -1,0 +1,18 @@
+{
+  "source": "seabed.stl",
+  "source_sha256": "168b971d3d8eec12f71fdad1a47ed1a6b9872fe7de005370d500bfe0df71ab36",
+  "source_triangles": 1866034,
+  "trajectory_input": "measurements.npz",
+  "measured_pose_samples": 901,
+  "distance_samples": 901,
+  "maximum_sample_spacing_m": 0.04224452388593627,
+  "minimum_sampled_center_distance_m": 1.789946329993881,
+  "closest_sample_holoocean_flu_m": [
+    4.959082126617432,
+    -54.895328521728516,
+    -43.45153045654297
+  ],
+  "sampling_error_bound_m": 0.021122261942968134,
+  "interpolated_polyline_minimum_center_clearance_lower_bound_m": 1.7688240680509129,
+  "interpretation": "Euclidean distance from the vehicle pose origin to the full-resolution STL. Consecutive measured poses are connected by straight segments. Exact point-to-triangle distances at the sample positions bound clearance along this polyline using the 1-Lipschitz distance function. Vehicle hull extent and unobserved motion between ticks are excluded."
+}

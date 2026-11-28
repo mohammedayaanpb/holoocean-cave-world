@@ -1,0 +1,57 @@
+{
+  "sample": "Ocean/Rooms-DataGen",
+  "package_binary": "Windows/Holodeck/Binaries/Win64/Holodeck",
+  "python": "2.3.0",
+  "[0, 0]": {
+    "start": [
+      -1.5,
+      10.0,
+      1.0
+    ],
+    "end": [
+      -1.5,
+      10.0,
+      1.0
+    ],
+    "change": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ticks": 120
+  },
+  "[160, 0]": {
+    "start": [
+      -1.5,
+      10.0,
+      1.0
+    ],
+    "end": [
+      -1.5,
+      10.0,
+      1.0
+    ],
+    "change": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ticks": 120
+  },
+  "stock_agent_map": {
+    "UAV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/UAV/UAVBlueprint.UAVBlueprint_C'",
+    "Android": null,
+    "SphereRobot": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SphereRobot/SphereRobotBlueprint.SphereRobotBlueprint_C'",
+    "NavAgent": null,
+    "TurtleAgent": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TurtleAgent/TurtleAgentBp.TurtleAgentBp_C'",
+    "HandAgent": null,
+    "HoveringAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/HoveringAUV/HoveringAUVBlueprint.HoveringAUVBlueprint_C'",
+    "TorpedoAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TorpedoAUV/TorpedoAUVBlueprint.TorpedoAUVBlueprint_C'",
+    "SurfaceVessel": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SurfaceVessel/SurfaceVesselBP.SurfaceVesselBP_C'",
+    "FixedWing": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/FixedWing/BP_FixedWing.BP_FixedWing_C'",
+    "BlueROV2": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/BlueROV2/BlueROV2BP.BlueROV2BP_C'",
+    "CougUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/CougUV/BP_CougUV.BP_CougUV_C'"
+  },
+  "equal_to_cave": true,
+  "turtle_warning": "[2026.11.27-23.19.11:289][  5]PIE: Warning: Trying to simulate physics on ''/Game/Worlds/Rooms.Rooms:PersistentLevel.TurtleAgentBp_C_2147482413.TurtleBodyMesh'' but it has ComplexAsSimple collision."
+}

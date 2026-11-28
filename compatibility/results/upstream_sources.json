@@ -1,0 +1,142 @@
+{
+  "remote": "https://github.com/byu-holoocean/HoloOcean.git",
+  "official_refs": {
+    "HEAD": "99fc3d79b2972bee7af76393d249865673c03398",
+    "refs/heads/release": "99fc3d79b2972bee7af76393d249865673c03398",
+    "refs/tags/v2.3.0": "49e70552dfd97273b7dfbe755fbe65d7738b24b7",
+    "refs/tags/v2.4.0": "99fc3d79b2972bee7af76393d249865673c03398"
+  },
+  "inventories": {
+    "agents": {
+      "v2.3.0": 13,
+      "v2.4.0": 14,
+      "added": [
+        "HuskyVehicle"
+      ],
+      "removed": []
+    },
+    "sensors_and_tasks": {
+      "v2.3.0": 39,
+      "v2.4.0": 48,
+      "added": [
+        "GPUImagingSonar",
+        "GPUProfilingSonar",
+        "GPUSidescanSonar",
+        "GPUSinglebeamSonar",
+        "RaycastImagingSonar",
+        "RaycastProfilingSonar",
+        "RaycastSidescanSonar",
+        "RaycastSinglebeamSonar",
+        "SemanticRaycastSinglebeamSonar"
+      ],
+      "removed": []
+    }
+  },
+  "cave_asset_sha256": {
+    "engine/Content/CaveWorld/M_URockA.uasset": "4b38da19b94d7757fef7c473e5033ee5492ccf0da4f5830699feab2bfe0f7049",
+    "engine/Content/CaveWorld/SM_UuvCave.uasset": "3646f1b5dc8ae906c1066f56ec09cf5e77ebeb43f6a0a13921ed4e3e87825de4",
+    "engine/Content/CaveWorld/UuvCave.umap": "972e06681fc12e168d1379222c598c4f38845ba37cb86b06729b6d113b6e42f0",
+    "engine/Content/CaveWorld/UuvCaveExplore.umap": "cc700cccd4c478ec02d1f39e076871183e637ebe15c455a927206d16e299dc5d",
+    "engine/Content/CaveWorld/UuvCaveHeadlights.umap": "1f1fb3c306e222d87d5de13e7b1e005e46129a20a70d3ee8a28bc3dc6ee455ab"
+  },
+  "installed_v230_manifest": {
+    "name": "CaveWorld",
+    "platform": "Windows",
+    "version": "2.3.0",
+    "path": "Windows/Holodeck/Binaries/Win64/Holodeck.exe",
+    "worlds": [
+      {
+        "name": "UuvCave",
+        "pre_start_steps": 5,
+        "env_min": [
+          -152,
+          -152,
+          -111
+        ],
+        "env_max": [
+          152,
+          152,
+          0
+        ]
+      },
+      {
+        "name": "UuvCaveHeadlights",
+        "pre_start_steps": 5,
+        "env_min": [
+          -152,
+          -152,
+          -111
+        ],
+        "env_max": [
+          152,
+          152,
+          0
+        ]
+      }
+    ]
+  },
+  "v230_cooked_asset_names": {
+    "CaveWorld": {
+      "DepthEffectMaterial.uasset": false,
+      "DepthEffectMaterial_GLSL.uasset": false,
+      "GTMaterial.uasset": true
+    },
+    "Ocean": {
+      "DepthEffectMaterial.uasset": true,
+      "DepthEffectMaterial_GLSL.uasset": true,
+      "GTMaterial.uasset": true
+    }
+  },
+  "isolated_v240_package": {
+    "source_commit": "99fc3d79b2972bee7af76393d249865673c03398",
+    "engine": "Unreal Engine 5.3",
+    "packager": "CaveWorld install_world.ps1 calling Unreal BuildCookRun, Windows Development",
+    "uat_success": true,
+    "manifest": {
+      "name": "CaveWorld",
+      "platform": "Windows",
+      "version": "2.4.0",
+      "path": "Windows/Holodeck/Binaries/Win64/Holodeck.exe",
+      "worlds": [
+        {
+          "name": "UuvCave",
+          "pre_start_steps": 5,
+          "env_min": [
+            -152,
+            -152,
+            -111
+          ],
+          "env_max": [
+            152,
+            152,
+            0
+          ]
+        },
+        {
+          "name": "UuvCaveHeadlights",
+          "pre_start_steps": 5,
+          "env_min": [
+            -152,
+            -152,
+            -111
+          ],
+          "env_max": [
+            152,
+            152,
+            0
+          ]
+        }
+      ]
+    },
+    "binary_sha256": "a7da96d94a55c20079632ebf68e74edc7bc169b1f5c1decda49186f5735ffe07",
+    "cooked_asset_names": {
+      "UuvCave.umap": true,
+      "UuvCaveHeadlights.umap": true,
+      "UuvCaveExplore.umap": true,
+      "DepthEffectMaterial.uasset": false,
+      "DepthEffectMaterial_GLSL.uasset": false,
+      "GTMaterial.uasset": true,
+      "DepthRayMatIndexMaterial.uasset": true
+    }
+  }
+}

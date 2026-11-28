@@ -1,0 +1,630 @@
+{
+  "version": "2.4.0",
+  "engine_commit": "99fc3d79b2972bee7af76393d249865673c03398",
+  "world": "UuvCaveHeadlights",
+  "mode": "Packaged Windows game",
+  "lights": "off",
+  "actor_tags": "as saved in the level",
+  "material": "The official source project lists cave material M_URockA at 3000 kg/m3 and 5000 m/s. Echo shifts validate geometry. Intensity has no field calibration.",
+  "results": {
+    "RaycastSinglebeamSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "OpeningAngle": 8,
+        "RangeSigma": 0,
+        "OpeningAngleRes": 1,
+        "CentralAngleRes": 10
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 7,
+          "max_intensity": 0.592294,
+          "peak_m": 4.2914,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 0.593713,
+          "peak_m": 3.3164,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "RaycastImagingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 64,
+        "Elevation": 6,
+        "AzimuthBins": 48
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 9,
+          "max_intensity": 3.379792,
+          "peak_m": 4.3523,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 2.868782,
+          "peak_m": 3.3773,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "RaycastProfilingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 64,
+        "Elevation": 2,
+        "AzimuthBins": 48
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 1.747527,
+          "peak_m": 4.3523,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 5,
+          "max_intensity": 2.292465,
+          "peak_m": 3.3773,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "SemanticRaycastSinglebeamSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "OpeningAngle": 8,
+        "RangeSigma": 0,
+        "OpeningAngleRes": 1,
+        "CentralAngleRes": 10,
+        "UseTags": true,
+        "UseIds": false
+      },
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            5
+          ],
+          "expected_shape": [
+            192,
+            5
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 7,
+          "max_intensity": 0.592294,
+          "peak_m": 4.2914,
+          "classes_with_positive_intensity": [
+            0
+          ],
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            5
+          ],
+          "expected_shape": [
+            192,
+            5
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 0.593713,
+          "peak_m": 3.3164,
+          "classes_with_positive_intensity": [
+            0
+          ],
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "GPUSinglebeamSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "OpeningAngle": 8,
+        "RangeSigma": 0,
+        "ResolutionX": 512
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 8,
+          "max_intensity": 0.58739,
+          "peak_m": 4.2305,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 0.585461,
+          "peak_m": 3.3164,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.9141,
+      "geometry_passed": true
+    },
+    "GPUImagingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 64,
+        "Elevation": 6,
+        "AzimuthBins": 48,
+        "ResolutionX": 512
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 9,
+          "max_intensity": 3.470756,
+          "peak_m": 4.3523,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 7,
+          "max_intensity": 3.363104,
+          "peak_m": 3.3773,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "GPUProfilingSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 64,
+        "Elevation": 2,
+        "AzimuthBins": 48,
+        "ResolutionX": 512
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 7,
+          "max_intensity": 2.25015,
+          "peak_m": 4.3523,
+          "ray_m": 4.3825,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192,
+            48
+          ],
+          "expected_shape": [
+            192,
+            48
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 6,
+          "max_intensity": 2.266471,
+          "peak_m": 3.3773,
+          "ray_m": 3.3867,
+          "position_m": [
+            -9.0038,
+            -53.8961,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.9958,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    },
+    "RaycastSidescanSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 16,
+        "Elevation": 4
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 20,
+          "max_intensity": 0.583809,
+          "peak_m": 5.3883,
+          "ray_m": 5.6345,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 15,
+          "max_intensity": 0.580903,
+          "peak_m": 4.4742,
+          "ray_m": 4.6375,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -30.4877
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.997,
+      "echo_shift_m": 0.9141,
+      "geometry_passed": true
+    },
+    "GPUSidescanSonar": {
+      "configuration": {
+        "RangeMin": 0.3,
+        "RangeMax": 12.0,
+        "RangeBins": 192,
+        "AddSigma": 0,
+        "MultSigma": 0,
+        "WaterDensity": 997,
+        "WaterSpeedSound": 1480,
+        "Azimuth": 16,
+        "Elevation": 4,
+        "ResolutionX": 512
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "stations": [
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 19,
+          "max_intensity": 0.58241,
+          "peak_m": 5.3883,
+          "ray_m": 5.6345,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -29.4885
+          ],
+          "collision_ticks": 0
+        },
+        {
+          "shape": [
+            192
+          ],
+          "expected_shape": [
+            192
+          ],
+          "frames": 7,
+          "finite": true,
+          "positive_range_bins": 15,
+          "max_intensity": 0.621767,
+          "peak_m": 4.4133,
+          "ray_m": 4.6375,
+          "position_m": [
+            -9.0038,
+            -54.8953,
+            -30.4877
+          ],
+          "collision_ticks": 0
+        }
+      ],
+      "ray_shift_m": 0.997,
+      "echo_shift_m": 0.975,
+      "geometry_passed": true
+    }
+  },
+  "package": {
+    "executable": "Windows/Holodeck/Binaries/Win64/Holodeck.exe",
+    "sha256": "a7da96d94a55c20079632ebf68e74edc7bc169b1f5c1decda49186f5735ffe07",
+    "index": "Windows/Holodeck/Content/Paks/Holodeck-Windows.utoc",
+    "named_entries": {
+      "UuvCaveHeadlights.umap": true,
+      "GTMaterial.uasset": true,
+      "DepthRayMatIndexMaterial.uasset": true,
+      "DepthEffectMaterial_GLSL.uasset": false,
+      "DepthEffectMaterial.uasset": false
+    }
+  }
+}

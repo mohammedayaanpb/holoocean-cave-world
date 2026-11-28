@@ -1,0 +1,220 @@
+{
+  "client_version": "2.3.0",
+  "scenario": "UuvCaveHeadlights-HoveringImagingSonar",
+  "navigation": {
+    "PoseSensor": {
+      "passed": true,
+      "displacement_m": [
+        0.06997369229793549,
+        1.4816932678222656,
+        -0.8124008178710938
+      ]
+    },
+    "LocationSensor": {
+      "passed": true,
+      "max_pose_error_m": 0.0
+    },
+    "OrientationSensor": {
+      "passed": true,
+      "max_pose_matrix_error": 0.0
+    },
+    "RotationSensor": {
+      "passed": true,
+      "yaw_start_end_deg": [
+        88.52373504638672,
+        45.00135040283203
+      ]
+    },
+    "VelocitySensor": {
+      "passed": true,
+      "max_m_s": 0.815529465675354,
+      "integrated_displacement_error_m": 0.0005096842651255429
+    },
+    "DynamicsSensor": {
+      "passed": true,
+      "sample_shape": [
+        18
+      ],
+      "max_velocity_error_m_s": 0.0
+    },
+    "DepthSensor": {
+      "passed": true,
+      "max_pose_z_error_m": 0.0
+    },
+    "IMUSensor": {
+      "passed": true,
+      "peak_yaw_rate_rad_s": 0.6059463024139404
+    },
+    "MagnetometerSensor": {
+      "passed": true,
+      "max_error_vs_rotated_unit_field": 5.960464477539063e-08
+    },
+    "DVLSensor": {
+      "passed": true,
+      "four_beam_range_span_m": [
+        2.193775177001953,
+        10.452710151672363
+      ],
+      "max_body_velocity_error_m_s": 5.960464477539063e-08
+    },
+    "RangeFinderSensor": {
+      "passed": true,
+      "range_decrease_on_1_5m_approach_m": 1.4707362651824951
+    },
+    "CollisionSensor": {
+      "passed": true,
+      "free_ticks": 250,
+      "free_hits": 0,
+      "contact_hits": 94
+    },
+    "AbuseSensor": {
+      "passed": true,
+      "threshold_m_s2": 0.5,
+      "flagged_ticks": 77,
+      "total_ticks": 250
+    },
+    "GPSSensor": {
+      "passed": true,
+      "cave_ticks": 250,
+      "cave_fixes": 0,
+      "shallow_fixes": 35,
+      "shallow_ticks": 35,
+      "max_shallow_pose_error_m": 0.0
+    }
+  },
+  "tasks": {
+    "DistanceTask": {
+      "passed": true,
+      "intermediate_rewards": 6,
+      "end": [
+        0.0,
+        1.0
+      ]
+    },
+    "LocationTask": {
+      "passed": true,
+      "before": [
+        0.0,
+        0.0
+      ],
+      "after": [
+        1.0,
+        1.0
+      ]
+    },
+    "FollowTask": {
+      "passed": true,
+      "target_agent": "leader",
+      "min_distance_m": 5,
+      "fov_radians": 1.5,
+      "named_target_stations": {
+        "start": {
+          "com_distance_m": 2.700000762939453,
+          "follower_yaw_deg": 89.91273498535156,
+          "distance_only_reward": 45.9999885559082,
+          "visible_only_reward": 45.9999885559082,
+          "distance_only_terminal": false,
+          "visible_only_terminal": false
+        },
+        "approach": {
+          "com_distance_m": 1.4033889770507812,
+          "follower_yaw_deg": 89.92252349853516,
+          "distance_only_reward": 71.93218231201172,
+          "visible_only_reward": 71.93218231201172,
+          "distance_only_terminal": false,
+          "visible_only_terminal": false
+        },
+        "withdraw": {
+          "com_distance_m": 2.6965866088867188,
+          "follower_yaw_deg": 89.92408752441406,
+          "distance_only_reward": 46.068206787109375,
+          "visible_only_reward": 46.068206787109375,
+          "distance_only_terminal": false,
+          "visible_only_terminal": false
+        },
+        "turn_away": {
+          "com_distance_m": 2.802126407623291,
+          "follower_yaw_deg": 0.31574946641921997,
+          "distance_only_reward": 45.3863639831543,
+          "visible_only_reward": 0.0,
+          "distance_only_terminal": false,
+          "visible_only_terminal": false
+        }
+      },
+      "max_aligned_reward_error": 6.103515625710543e-05,
+      "tagged_prop_control": {
+        "tag": "CaveCheckMarker",
+        "before_spawn_after_spawn_and_after_approach_rewards": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "before_spawn_after_spawn_and_after_approach_ray_m": [
+          3.909980058670044,
+          2.2982380390167236,
+          0.8508917093276978
+        ],
+        "prop_detected_by_rangefinder": true
+      }
+    },
+    "CupGameTask": {
+      "status": "requires world-specific task or state producer",
+      "observed_values": [
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "CleanUpTask": {
+      "status": "requires world-specific task or state producer",
+      "observed_values": [
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "WorldNumSensor": {
+      "status": "requires world-specific task or state producer",
+      "observed_values": [
+        [
+          0.0
+        ]
+      ]
+    },
+    "BallLocationSensor": {
+      "status": "requires world-specific task or state producer",
+      "observed_values": [
+        [
+          0
+        ]
+      ]
+    },
+    "AvoidTask": {
+      "client_registered": true,
+      "native_factory_registered": false,
+      "status": "inspect native factory; no runtime attempt"
+    }
+  },
+  "reference_vehicles": {
+    "BlueROV2": {
+      "passed": true,
+      "displacement_m": [
+        0.969921886920929,
+        -0.00624847412109375,
+        -0.0079803466796875
+      ],
+      "collision_ticks": 0
+    },
+    "TorpedoAUV": {
+      "passed": true,
+      "displacement_m": [
+        1.2926169633865356,
+        0.0,
+        0.0
+      ],
+      "collision_ticks": 0
+    }
+  }
+}

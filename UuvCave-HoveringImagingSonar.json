@@ -1,0 +1,62 @@
+{
+    "name": "HoveringImagingSonar",
+    "world": "UuvCave",
+    "package_name": "CaveWorld",
+    "main_agent": "auv0",
+    "ticks_per_sec": 30,
+    "frames_per_sec": false,
+    "window_width": 960,
+    "window_height": 540,
+    "env_min": [-152, -152, -111],
+    "env_max": [152, 152, 0],
+    "octree_min": 0.1,
+    "octree_max": 6.4,
+    "flashlight": [
+        {"flashlight_name": "flashlight1", "intensity": 12000, "beam_width": 58,
+         "angle_pitch": -8, "angle_yaw": -15},
+        {"flashlight_name": "flashlight2", "intensity": 12000, "beam_width": 58,
+         "angle_pitch": -8, "angle_yaw": 15}
+    ],
+    "agents": [
+        {
+            "agent_name": "auv0",
+            "agent_type": "HoveringAUV",
+            "control_scheme": 1,
+            "location": [-9, -55, -29.5],
+            "rotation": [0, 0, 90],
+            "sensors": [
+                {"sensor_type": "PoseSensor", "socket": "COM"},
+                {"sensor_type": "CollisionSensor", "socket": "COM"},
+                {
+                    "sensor_type": "RangeFinderSensor",
+                    "sensor_name": "WallRange",
+                    "socket": "COM",
+                    "configuration": {"LaserAngle": 0, "LaserMaxDistance": 24}
+                },
+                {
+                    "sensor_type": "RangeFinderSensor",
+                    "sensor_name": "CeilingRange",
+                    "socket": "COM",
+                    "configuration": {"LaserAngle": 90, "LaserMaxDistance": 24}
+                },
+                {
+                    "sensor_type": "RangeFinderSensor",
+                    "sensor_name": "FloorRange",
+                    "socket": "COM",
+                    "configuration": {"LaserAngle": -90, "LaserMaxDistance": 24}
+                },
+                {
+                    "sensor_type": "ImagingSonar",
+                    "socket": "COM",
+                    "Hz": 2,
+                    "configuration": {
+                        "RangeMin": 0.3, "RangeMax": 12.0, "RangeBins": 192,
+                        "Azimuth": 100, "AzimuthBins": 128, "Elevation": 8,
+                        "UseApprox": false, "InitOctreeRange": 3,
+                        "ShowWarning": false, "MultiPath": false
+                    }
+                }
+            ]
+        }
+    ]
+}

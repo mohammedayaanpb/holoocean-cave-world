@@ -1,0 +1,13 @@
+{
+    "coordinate_frame": "HoloOcean world FLU, metres; +Z up",
+    "source_mesh": "https://github.com/Paul-antoineLeTolguenec/uuv_cave_world/blob/c1d2e0da3b5d1d3a9c0e26a2f55f8625709fe250/models/tutorial_seabed/meshes/seabed.stl",
+    "source_sha256": "168b971d3d8eec12f71fdad1a47ed1a6b9872fe7de005370d500bfe0df71ab36",
+    "source_to_world": "x=5*x_stl, y=5*y_stl, z=5*z_stl-40",
+    "checkpoints": [
+        {"name": "Upper passage", "position_m": [-9, -55, -29.5], "wall_yaw_deg": 90, "wall_range_m": 4.464, "ceiling_m": 5.724, "floor_m": 5.591},
+        {"name": "Middle passage", "position_m": [0, -55, -38.5], "wall_yaw_deg": 90, "wall_range_m": 3.988, "ceiling_m": 6.826, "floor_m": 6.878},
+        {"name": "Wall approach", "position_m": [0, -53.5, -38.5], "wall_yaw_deg": 90, "wall_range_m": 2.488, "ceiling_m": 6.495, "floor_m": 4.294},
+        {"name": "Return to middle", "position_m": [0, -55, -38.5], "wall_yaw_deg": 90, "wall_range_m": 3.988, "ceiling_m": 6.826, "floor_m": 6.878},
+        {"name": "Lower passage", "position_m": [9, -55, -46], "wall_yaw_deg": 90, "wall_range_m": 4.402, "ceiling_m": 5.160, "floor_m": 5.241}
+    ]
+}

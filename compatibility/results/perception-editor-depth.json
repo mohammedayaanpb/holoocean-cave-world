@@ -1,0 +1,181 @@
+{
+  "holoocean": "2.3.0",
+  "scenario": "UuvCaveHeadlights-HoveringImagingSonar",
+  "mount_m": [
+    0.46,
+    0,
+    0.03
+  ],
+  "status": {
+    "DepthCamera": "passed_geometry"
+  },
+  "samples": {
+    "far_lit": {
+      "time_s": 1.4666666666666666,
+      "position_m": [
+        -9.001483917236328,
+        -54.896034240722656,
+        -29.48772621154785
+      ],
+      "wall_ray_m": 3.9257407188415527,
+      "RGBCamera": {
+        "central_mean": 58.61347113715278,
+        "central_std": 36.40460749388286,
+        "central_lit_fraction": 0.84423828125
+      },
+      "CameraSensor": {
+        "central_mean": 111.19683159722221,
+        "central_std": 46.31992545500074,
+        "central_lit_fraction": 0.983642578125
+      },
+      "ViewportCapture": {
+        "central_mean": 67.29920689461163,
+        "central_std": 64.33870109922178,
+        "central_lit_fraction": 0.6639238522376543
+      },
+      "DepthCamera": {
+        "center_3x3_m": 3.8817527223678066,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          9,
+          115,
+          153
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 3.9234631061553955
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 3.9234631061553955,
+        "near_axis_labels": [
+          17
+        ],
+        "near_axis_object_ids": [
+          43564
+        ]
+      }
+    },
+    "near_lit": {
+      "time_s": 4.8,
+      "position_m": [
+        -9.003913879394531,
+        -53.90333557128906,
+        -29.48851203918457
+      ],
+      "wall_ray_m": 2.94412899017334,
+      "RGBCamera": {
+        "central_mean": 202.2516818576389,
+        "central_std": 29.085595519879043,
+        "central_lit_fraction": 1.0
+      },
+      "CameraSensor": {
+        "central_mean": 231.90234375,
+        "central_std": 18.207740213417196,
+        "central_lit_fraction": 1.0
+      },
+      "ViewportCapture": {
+        "central_mean": 112.46406008873457,
+        "central_std": 89.20559359569704,
+        "central_lit_fraction": 0.7687325183256173
+      },
+      "DepthCamera": {
+        "center_3x3_m": 2.927363093338197,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          9,
+          115,
+          153
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 3,
+        "pooled_points": 1620,
+        "points_within_2_5_deg": 9,
+        "near_axis_m": 2.946509599685669
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 3,
+        "pooled_points": 1620,
+        "points_within_2_5_deg": 9,
+        "near_axis_m": 2.946509599685669,
+        "near_axis_labels": [
+          17
+        ],
+        "near_axis_object_ids": [
+          43564
+        ]
+      }
+    },
+    "near_dark": {
+      "time_s": 6.466666666666667,
+      "position_m": [
+        -9.003921508789062,
+        -53.895626068115234,
+        -29.48851203918457
+      ],
+      "wall_ray_m": 2.936511754989624,
+      "RGBCamera": {
+        "central_mean": 0.0,
+        "central_std": 0.0,
+        "central_lit_fraction": 0.0
+      },
+      "CameraSensor": {
+        "central_mean": 0.0,
+        "central_std": 0.0,
+        "central_lit_fraction": 0.0
+      },
+      "ViewportCapture": {
+        "central_mean": 0.0,
+        "central_std": 0.0,
+        "central_lit_fraction": 0.0
+      },
+      "DepthCamera": {
+        "center_3x3_m": 2.9201509308904963,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          9,
+          115,
+          153
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 2.9366021156311035
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 2.9366021156311035,
+        "near_axis_labels": [
+          17
+        ],
+        "near_axis_object_ids": [
+          43564
+        ]
+      }
+    }
+  },
+  "shader_messages": [],
+  "runtime": "Unreal Editor standalone with uncooked materials and transient Rock stencil"
+}

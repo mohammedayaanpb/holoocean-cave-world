@@ -1,0 +1,44 @@
+{
+  "world": "UuvCave",
+  "runtime": "UE 5.3 standalone editor game, HoloOcean 2.3.0, Windows",
+  "test": "Intentional low-speed +Y wall contact from middle passage; COM pose controller and CollisionSensor",
+  "ticks_per_second": 30,
+  "ticks": 821,
+  "start_m": [
+    0.0006699664518237114,
+    -54.9107551574707,
+    -38.480812072753906
+  ],
+  "start_wall_range_m": 3.9086294174194336,
+  "target_ramp_m_s": 0.3,
+  "final_target_m": [
+    0.0,
+    -49.8,
+    -38.5
+  ],
+  "hold_s": 8,
+  "contact_ticks": 409,
+  "initial_free_motion_m": 3.3866958618164062,
+  "first_contact": {
+    "time_s": 13.733333333333333,
+    "position_m": [
+      -0.003278034506365657,
+      -51.5240592956543,
+      -38.4881706237793
+    ],
+    "COM_wall_range_m": 0.4984409213066101,
+    "target_y_m": -51.48
+  },
+  "last_3s_y_span_m": 3.814697265625e-06,
+  "last_3s_y_mean_m": -51.523538716634114,
+  "last_3s_max_y_m": -51.523536682128906,
+  "last_3s_mean_wall_range_m": 0.4967885156472524,
+  "final_position_m": [
+    -0.0014449841110035777,
+    -51.52354049682617,
+    -38.487064361572266
+  ],
+  "last_3s_contact_ticks": 90,
+  "final_target_error_y_m": 1.7235404968261747,
+  "passed": true
+}

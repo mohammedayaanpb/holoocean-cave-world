@@ -1,0 +1,247 @@
+{
+  "holoocean": "2.3.0",
+  "scenario": "UuvCaveHeadlights-HoveringImagingSonar",
+  "mount_m": [
+    0.46,
+    0,
+    0.03
+  ],
+  "status": {
+    "RGBCamera": "passed",
+    "CameraSensor": "passed",
+    "ViewportCapture": "passed",
+    "DepthCamera": "range_disagrees",
+    "RaycastLidar": "passed_geometry",
+    "RaycastSemanticLidar": "passed_geometry_no_cave_class_rock_stencil_verified",
+    "SemanticSegmentationCamera": "unlabeled_cave_rock_stencil_verified"
+  },
+  "samples": {
+    "far_lit": {
+      "time_s": 1.4666666666666666,
+      "position_m": [
+        -9.000598907470703,
+        -54.89550018310547,
+        -29.487028121948242
+      ],
+      "wall_ray_m": 3.9227542877197266,
+      "RGBCamera": {
+        "central_mean": 58.622477213541664,
+        "central_std": 36.415681033619954,
+        "central_lit_fraction": 0.8436686197916666
+      },
+      "CameraSensor": {
+        "central_mean": 111.21061197916667,
+        "central_std": 46.31302544063173,
+        "central_lit_fraction": 0.9835611979166666
+      },
+      "ViewportCapture": {
+        "central_mean": 67.25333357445987,
+        "central_std": 64.33825578039918,
+        "central_lit_fraction": 0.6641408661265432
+      },
+      "DepthCamera": {
+        "center_3x3_m": 486.5204385829233,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          0,
+          0,
+          0
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 3.9196958541870117
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 3.9196958541870117,
+        "near_axis_labels": [
+          0
+        ],
+        "near_axis_object_ids": [
+          22813
+        ]
+      }
+    },
+    "near_lit": {
+      "time_s": 4.8,
+      "position_m": [
+        -9.003914833068848,
+        -53.90333938598633,
+        -29.488510131835938
+      ],
+      "wall_ray_m": 2.944176435470581,
+      "RGBCamera": {
+        "central_mean": 202.2524142795139,
+        "central_std": 29.088618424651813,
+        "central_lit_fraction": 1.0
+      },
+      "CameraSensor": {
+        "central_mean": 231.90380859375,
+        "central_std": 18.205239931337807,
+        "central_lit_fraction": 1.0
+      },
+      "ViewportCapture": {
+        "central_mean": 112.46102591306585,
+        "central_std": 89.20267377221634,
+        "central_lit_fraction": 0.7687807436342593
+      },
+      "DepthCamera": {
+        "center_3x3_m": 1000.0,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          0,
+          0,
+          0
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 3,
+        "pooled_points": 1620,
+        "points_within_2_5_deg": 9,
+        "near_axis_m": 2.9465548992156982
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 3,
+        "pooled_points": 1620,
+        "points_within_2_5_deg": 9,
+        "near_axis_m": 2.9465548992156982,
+        "near_axis_labels": [
+          0
+        ],
+        "near_axis_object_ids": [
+          22813
+        ]
+      }
+    },
+    "near_dark": {
+      "time_s": 6.466666666666667,
+      "position_m": [
+        -9.003925323486328,
+        -53.8956298828125,
+        -29.48851203918457
+      ],
+      "wall_ray_m": 2.9365715980529785,
+      "RGBCamera": {
+        "central_mean": 0.0,
+        "central_std": 0.0,
+        "central_lit_fraction": 0.0
+      },
+      "CameraSensor": {
+        "central_mean": 0.0,
+        "central_std": 0.0,
+        "central_lit_fraction": 0.0
+      },
+      "ViewportCapture": {
+        "central_mean": 2.0093878600823043e-06,
+        "central_std": 0.0008184081596130356,
+        "central_lit_fraction": 0.0
+      },
+      "DepthCamera": {
+        "center_3x3_m": 0.0,
+        "finite_fraction": 1.0
+      },
+      "SemanticSegmentationCamera": {
+        "distinct_bgr": 1,
+        "most_common_bgr": [
+          0,
+          0,
+          0
+        ],
+        "most_common_fraction": 1.0
+      },
+      "RaycastLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 2.9366602897644043
+      },
+      "RaycastSemanticLidar": {
+        "nonempty_frames": 4,
+        "pooled_points": 2160,
+        "points_within_2_5_deg": 12,
+        "near_axis_m": 2.9366602897644043,
+        "near_axis_labels": [
+          0
+        ],
+        "near_axis_object_ids": [
+          22813
+        ]
+      }
+    }
+  },
+  "transient_rock_stencil_control": {
+    "time_s": 1.4666666666666666,
+    "position_m": [
+      -9.000499725341797,
+      -54.89549255371094,
+      -29.487035751342773
+    ],
+    "wall_ray_m": 3.9215428829193115,
+    "RGBCamera": {
+      "central_mean": 58.61631944444445,
+      "central_std": 36.411642183666764,
+      "central_lit_fraction": 0.8433430989583334
+    },
+    "CameraSensor": {
+      "central_mean": 111.21034071180556,
+      "central_std": 46.314048753745936,
+      "central_lit_fraction": 0.9835611979166666
+    },
+    "ViewportCapture": {
+      "central_mean": 67.24126117219649,
+      "central_std": 64.33479814731227,
+      "central_lit_fraction": 0.6642343026620371
+    },
+    "DepthCamera": {
+      "center_3x3_m": 486.520378978275,
+      "finite_fraction": 1.0
+    },
+    "SemanticSegmentationCamera": {
+      "distinct_bgr": 1,
+      "most_common_bgr": [
+        9,
+        115,
+        153
+      ],
+      "most_common_fraction": 1.0
+    },
+    "RaycastLidar": {
+      "nonempty_frames": 4,
+      "pooled_points": 2160,
+      "points_within_2_5_deg": 12,
+      "near_axis_m": 3.9181973934173584
+    },
+    "RaycastSemanticLidar": {
+      "nonempty_frames": 4,
+      "pooled_points": 2160,
+      "points_within_2_5_deg": 12,
+      "near_axis_m": 3.9181973934173584,
+      "near_axis_labels": [
+        17
+      ],
+      "near_axis_object_ids": [
+        23380
+      ]
+    }
+  },
+  "shader_messages": [
+    "LogStreaming: Warning: LoadPackage: SkipPackage: /Game/PostProcessingMaterials/DepthEffectMaterial (0x4D59E60ED625C352) - The package to load does not exist on disk or in the loader",
+    "LogStreaming: Warning: LoadPackage: SkipPackage: /Game/PostProcessingMaterials/DepthEffectMaterial_GLSL (0xB6599A1B18AE513F) - The package to load does not exist on disk or in the loader",
+    "LogTemp: Error: Failed to load DepthEffectMaterial!",
+    "LogUObjectGlobals: Warning: Failed to find object 'MaterialInterface /Game/PostProcessingMaterials/DepthEffectMaterial.DepthEffectMaterial'",
+    "LogUObjectGlobals: Warning: Failed to find object 'MaterialInterface /Game/PostProcessingMaterials/DepthEffectMaterial_GLSL.DepthEffectMaterial_GLSL'"
+  ]
+}

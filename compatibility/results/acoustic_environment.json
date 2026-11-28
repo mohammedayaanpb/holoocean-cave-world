@@ -1,0 +1,284 @@
+{
+  "package": "CaveWorld",
+  "scenario": "UuvCaveHeadlights-HoveringImagingSonar",
+  "client_version": "2.3.0",
+  "results": {
+    "comms": {
+      "passed": true,
+      "AcousticBeaconSensor": {
+        "passed": true
+      },
+      "OpticalModemSensor": {
+        "passed": true
+      },
+      "trials": [
+        {
+          "aligned": true,
+          "headings_deg": [
+            -0.0,
+            179.82849
+          ],
+          "separation_m": 1.79069,
+          "sender": 0,
+          "receiver": 1,
+          "expected_payload": "cave-0-1-aligned-True",
+          "acoustic_delivered": true,
+          "optical_delivered": true
+        },
+        {
+          "aligned": true,
+          "headings_deg": [
+            -0.0,
+            179.82849
+          ],
+          "separation_m": 1.79069,
+          "sender": 1,
+          "receiver": 0,
+          "expected_payload": "cave-1-0-aligned-True",
+          "acoustic_delivered": true,
+          "optical_delivered": true
+        },
+        {
+          "aligned": false,
+          "headings_deg": [
+            -0.0,
+            89.6725
+          ],
+          "separation_m": 1.89454,
+          "sender": 0,
+          "receiver": 1,
+          "expected_payload": "cave-0-1-aligned-False",
+          "acoustic_delivered": true,
+          "optical_delivered": false
+        },
+        {
+          "aligned": false,
+          "headings_deg": [
+            -0.0,
+            89.6725
+          ],
+          "separation_m": 1.89454,
+          "sender": 1,
+          "receiver": 0,
+          "expected_payload": "cave-1-0-aligned-False",
+          "acoustic_delivered": true,
+          "optical_delivered": false
+        }
+      ]
+    },
+    "bst": {
+      "passed": true,
+      "stations": [
+        {
+          "depth_m": 29.48851203918457,
+          "bst": [
+            1.05697,
+            33.04289,
+            22.45673
+          ],
+          "expected_psu": 33.042889883524204,
+          "expected_temperature_c": 22.456728142026723
+        },
+        {
+          "depth_m": 31.486717224121094,
+          "bst": [
+            1.04776,
+            33.04725,
+            22.40144
+          ],
+          "expected_psu": 33.047254429844806,
+          "expected_temperature_c": 22.40144388863249
+        }
+      ],
+      "custom_temperature_c": 16.25
+    },
+    "SidescanSonar": {
+      "passed": true,
+      "stations": [
+        {
+          "pose_m": [
+            -9.00392,
+            -54.89533,
+            -29.48851
+          ],
+          "frame_shape": [
+            192
+          ],
+          "settled_frames": 10,
+          "finite": true,
+          "positive_bins": 67,
+          "reference_ray_m": 5.6344,
+          "echo_m": [
+            4.7484375,
+            5.479687499999999
+          ]
+        },
+        {
+          "pose_m": [
+            -9.00393,
+            -54.89533,
+            -30.4883
+          ],
+          "frame_shape": [
+            192
+          ],
+          "settled_frames": 11,
+          "finite": true,
+          "positive_bins": 78,
+          "reference_ray_m": 4.6363,
+          "echo_m": [
+            4.0171874999999995,
+            4.504687499999999
+          ]
+        }
+      ],
+      "ray_shift_m": 0.9981,
+      "echo_shift_m": [
+        0.73125,
+        0.975
+      ],
+      "collision_ticks": 0,
+      "measure": "first nonzero slant range in each swath"
+    },
+    "ProfilingSonar": {
+      "passed": true,
+      "stations": [
+        {
+          "pose_m": [
+            -9.00392,
+            -54.89533,
+            -29.48851
+          ],
+          "frame_shape": [
+            192,
+            96
+          ],
+          "settled_frames": 10,
+          "finite": true,
+          "positive_bins": 123,
+          "reference_ray_m": 4.3827,
+          "echo_m": [
+            4.29140625
+          ]
+        },
+        {
+          "pose_m": [
+            -9.00393,
+            -53.89555,
+            -29.48851
+          ],
+          "frame_shape": [
+            192,
+            96
+          ],
+          "settled_frames": 11,
+          "finite": true,
+          "positive_bins": 61,
+          "reference_ray_m": 3.3856,
+          "echo_m": [
+            3.3164062499999996
+          ]
+        }
+      ],
+      "ray_shift_m": 0.9971,
+      "echo_shift_m": [
+        0.975
+      ],
+      "collision_ticks": 0,
+      "measure": "dominant near-axis echo"
+    },
+    "ImagingSonar": {
+      "passed": true,
+      "stations": [
+        {
+          "pose_m": [
+            -9.00392,
+            -54.89533,
+            -29.48851
+          ],
+          "frame_shape": [
+            192,
+            96
+          ],
+          "settled_frames": 10,
+          "finite": true,
+          "positive_bins": 123,
+          "reference_ray_m": 4.3827,
+          "echo_m": [
+            4.29140625
+          ]
+        },
+        {
+          "pose_m": [
+            -9.00393,
+            -53.89555,
+            -29.48851
+          ],
+          "frame_shape": [
+            192,
+            96
+          ],
+          "settled_frames": 11,
+          "finite": true,
+          "positive_bins": 61,
+          "reference_ray_m": 3.3856,
+          "echo_m": [
+            3.3164062499999996
+          ]
+        }
+      ],
+      "ray_shift_m": 0.9971,
+      "echo_shift_m": [
+        0.975
+      ],
+      "collision_ticks": 0,
+      "measure": "dominant near-axis echo"
+    },
+    "SinglebeamSonar": {
+      "passed": true,
+      "stations": [
+        {
+          "pose_m": [
+            -9.00392,
+            -54.89533,
+            -29.48851
+          ],
+          "frame_shape": [
+            192
+          ],
+          "settled_frames": 10,
+          "finite": true,
+          "positive_bins": 6,
+          "reference_ray_m": 4.3827,
+          "echo_m": [
+            4.29140625
+          ]
+        },
+        {
+          "pose_m": [
+            -9.00393,
+            -53.89555,
+            -29.48851
+          ],
+          "frame_shape": [
+            192
+          ],
+          "settled_frames": 11,
+          "finite": true,
+          "positive_bins": 6,
+          "reference_ray_m": 3.3856,
+          "echo_m": [
+            3.3164062499999996
+          ]
+        }
+      ],
+      "ray_shift_m": 0.9971,
+      "echo_shift_m": [
+        0.975
+      ],
+      "collision_ticks": 0,
+      "measure": "dominant near-axis echo"
+    }
+  },
+  "passed": true
+}

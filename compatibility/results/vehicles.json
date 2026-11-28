@@ -1,0 +1,474 @@
+{
+  "scenario": "UuvCave-HoveringImagingSonar",
+  "holoocean_version": "2.3.0",
+  "packaged_AgentBpMap": {
+    "UAV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/UAV/UAVBlueprint.UAVBlueprint_C'",
+    "Android": null,
+    "SphereRobot": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SphereRobot/SphereRobotBlueprint.SphereRobotBlueprint_C'",
+    "NavAgent": null,
+    "TurtleAgent": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TurtleAgent/TurtleAgentBp.TurtleAgentBp_C'",
+    "HandAgent": null,
+    "HoveringAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/HoveringAUV/HoveringAUVBlueprint.HoveringAUVBlueprint_C'",
+    "TorpedoAUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/TorpedoAUV/TorpedoAUVBlueprint.TorpedoAUVBlueprint_C'",
+    "SurfaceVessel": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/SurfaceVessel/SurfaceVesselBP.SurfaceVesselBP_C'",
+    "FixedWing": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/FixedWing/BP_FixedWing.BP_FixedWing_C'",
+    "BlueROV2": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/BlueROV2/BlueROV2BP.BlueROV2BP_C'",
+    "CougUV": "/Script/Engine.BlueprintGeneratedClass'/Game/HolodeckContent/Agents/CougUV/BP_CougUV.BP_CougUV_C'"
+  },
+  "vehicles": {
+    "SphereAgent": {
+      "engine_key": "SphereRobot",
+      "status": "control response",
+      "scheme": 1,
+      "ticks_per_trial": 35,
+      "neutral_command": [
+        0,
+        0
+      ],
+      "active_command": [
+        0.035,
+        0
+      ],
+      "neutral": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "active": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -7.774999618530273,
+          -55.0,
+          -29.5
+        ],
+        "change_m": [
+          1.2250003814697266,
+          0.0,
+          0.0
+        ]
+      },
+      "response_axis": "x",
+      "active_minus_neutral_m": 1.2250003814697266
+    },
+    "UavAgent": {
+      "engine_key": "UAV",
+      "status": "control response",
+      "scheme": 0,
+      "ticks_per_trial": 24,
+      "neutral_command": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "active_command": [
+        0,
+        0,
+        0,
+        250
+      ],
+      "neutral": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          39.79083251953125
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          36.372283935546875
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          -3.418548583984375
+        ]
+      },
+      "active": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          39.79083251953125
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          42.12286376953125
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          2.33203125
+        ]
+      },
+      "response_axis": "z",
+      "active_minus_neutral_m": 5.750579833984375
+    },
+    "NavAgent": {
+      "engine_key": "NavAgent",
+      "status": "null spawn binding",
+      "method": "live packaged game mode reflection"
+    },
+    "AndroidAgent": {
+      "engine_key": "Android",
+      "status": "null spawn binding",
+      "method": "live packaged game mode reflection"
+    },
+    "HandAgent": {
+      "engine_key": "HandAgent",
+      "status": "null spawn binding",
+      "method": "live packaged game mode reflection"
+    },
+    "TurtleAgent": {
+      "engine_key": "TurtleAgent",
+      "status": "motion not demonstrated",
+      "scheme": 0,
+      "ticks_per_trial": 25,
+      "neutral_command": [
+        0,
+        0
+      ],
+      "active_command": [
+        100,
+        0
+      ],
+      "neutral": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -34.20000076293945
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -34.20000076293945
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "active": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -34.20000076293945
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -34.20000076293945
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "response_axis": "x",
+      "active_minus_neutral_m": 0.0,
+      "clear_midwater_retest": {
+        "status": "motion not demonstrated",
+        "scheme": 0,
+        "ticks_per_trial": 120,
+        "neutral_command": [
+          0,
+          0
+        ],
+        "active_command": [
+          160,
+          0
+        ],
+        "neutral": {
+          "start_m": [
+            -9.0,
+            -55.0,
+            -29.5
+          ],
+          "end_m": [
+            -9.0,
+            -55.0,
+            -29.5
+          ],
+          "change_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "active": {
+          "start_m": [
+            -9.0,
+            -55.0,
+            -29.5
+          ],
+          "end_m": [
+            -9.0,
+            -55.0,
+            -29.5
+          ],
+          "change_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "response_axis": "x",
+        "active_minus_neutral_m": 0.0
+      },
+      "unreal_warning": "[2026.11.27-23.09.59:860][  5]PIE: Warning: Trying to simulate physics on ''/Game/CaveWorld/UuvCave.UuvCave:PersistentLevel.TurtleAgentBp_C_2147482418.TurtleBodyMesh'' but it has ComplexAsSimple collision."
+    },
+    "ScubaDiver": {
+      "engine_key": "ScubaDiver",
+      "status": "missing spawn binding",
+      "method": "live packaged game mode reflection"
+    },
+    "SurfaceVessel": {
+      "engine_key": "SurfaceVessel",
+      "status": "control response",
+      "scheme": 0,
+      "ticks_per_trial": 48,
+      "neutral_command": [
+        0,
+        0
+      ],
+      "active_command": [
+        50,
+        50
+      ],
+      "neutral": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          0.23535753786563873
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          0.15824393928050995
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          -0.07711359858512878
+        ]
+      },
+      "active": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          0.24598510563373566
+        ],
+        "end_m": [
+          -8.804774284362793,
+          -55.0,
+          0.1647411584854126
+        ],
+        "change_m": [
+          0.19522571563720703,
+          0.0,
+          -0.08124394714832306
+        ]
+      },
+      "response_axis": "x",
+      "active_minus_neutral_m": 0.19522571563720703
+    },
+    "CougUV": {
+      "engine_key": "CougUV",
+      "status": "control response",
+      "scheme": 0,
+      "ticks_per_trial": 60,
+      "neutral_command": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "active_command": [
+        0,
+        0,
+        0,
+        0,
+        50
+      ],
+      "neutral": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "change_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "active": {
+        "start_m": [
+          -9.0,
+          -55.0,
+          -29.5
+        ],
+        "end_m": [
+          -7.288813591003418,
+          -55.0,
+          -29.5
+        ],
+        "change_m": [
+          1.711186408996582,
+          0.0,
+          0.0
+        ]
+      },
+      "response_axis": "x",
+      "active_minus_neutral_m": 1.711186408996582
+    },
+    "FixedWing": {
+      "engine_key": "FixedWing",
+      "status": "control response",
+      "scheme": 1,
+      "ticks_per_trial": 75,
+      "neutral_command": [
+        -9,
+        -55,
+        40,
+        0,
+        0,
+        0
+      ],
+      "active_command": [
+        -8,
+        -55,
+        40,
+        0,
+        0,
+        0
+      ],
+      "neutral": {
+        "start_m": [
+          -8.979562759399414,
+          -54.97956085205078,
+          39.77928161621094
+        ],
+        "end_m": [
+          -8.71996021270752,
+          -54.99964141845703,
+          24.368492126464844
+        ],
+        "change_m": [
+          0.25960254669189453,
+          -0.02008056640625,
+          -15.410789489746094
+        ]
+      },
+      "active": {
+        "start_m": [
+          -8.979562759399414,
+          -54.97956085205078,
+          39.77928161621094
+        ],
+        "end_m": [
+          -7.774243354797363,
+          -54.99964141845703,
+          24.368492126464844
+        ],
+        "change_m": [
+          1.2053194046020508,
+          -0.02008056640625,
+          -15.410789489746094
+        ]
+      },
+      "response_axis": "x",
+      "active_minus_neutral_m": 0.9457168579101562,
+      "thruster_retest": {
+        "status": "control response",
+        "scheme": 0,
+        "ticks_per_trial": 48,
+        "neutral_command": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active_command": [
+          0,
+          0,
+          0,
+          0,
+          30,
+          30,
+          30,
+          30
+        ],
+        "neutral": {
+          "start_m": [
+            -9.0,
+            -55.0,
+            39.79971694946289
+          ],
+          "end_m": [
+            -9.0,
+            -55.0,
+            30.63930892944336
+          ],
+          "change_m": [
+            0.0,
+            0.0,
+            -9.160408020019531
+          ]
+        },
+        "active": {
+          "start_m": [
+            -9.0,
+            -55.0,
+            39.79971694946289
+          ],
+          "end_m": [
+            -6.8231306076049805,
+            -55.0,
+            30.63930892944336
+          ],
+          "change_m": [
+            2.1768693923950195,
+            0.0,
+            -9.160408020019531
+          ]
+        },
+        "response_axis": "x",
+        "active_minus_neutral_m": 2.1768693923950195
+      }
+    }
+  },
+  "skeletal_preflight": {
+    "JointRotationSensor": "Attempting to use JointRotationSensor with unsupportedagent type 'HoveringAUV'!",
+    "PressureSensor": "Attempting to use PressureSensor with unsupportedagent type 'HoveringAUV'!",
+    "RelativeSkeletalPositionSensor": "Attempting to use RelativeSkeletalPositionSensor with unsupportedagent type HoveringAUV!"
+  }
+}
